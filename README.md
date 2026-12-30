@@ -4,12 +4,13 @@
 
 Paste logs, `cURL` commands, `.env` configs, JSON, or YAML before sending them to ChatGPT, Claude, or Gemini. MaskPaste replaces secrets with deterministic placeholders (`[REDACTED_JWT_1]`, `[REDACTED_OPENAI_KEY_1]`) **100% in browser RAM**. When the AI replies, paste the response into the **Restore** tab to swap your original values back locally.
 
+[![CI](https://github.com/Denowen/maskpaste/actions/workflows/ci.yml/badge.svg)](https://github.com/Denowen/maskpaste/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-10b981.svg)](LICENSE)
 [![Runtime Dependencies: 0](https://img.shields.io/badge/runtime%20dependencies-0-10b981.svg)](package.json)
 [![CSP connect-src 'none'](https://img.shields.io/badge/CSP-connect--src%20'none'-0ea5e9.svg)](#verify-the-zero-network-guarantee-yourself)
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6.svg)](tsconfig.json)
 
-**Live Demo:** `https://denowen.github.io/maskpaste/` *(enable GitHub Pages to publish)*
+**Live Demo:** [denowen.github.io/maskpaste](https://denowen.github.io/maskpaste/)
 
 ![MaskPaste Interface](docs/screenshot.png)
 
